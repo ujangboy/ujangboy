@@ -4,10 +4,10 @@
 
 ## Tentang Saya
 
-- 🌱 Saat ini belajar Python, Machine Learning, dan pengembangan AI agent
-- 🎮 Tertarik juga dengan game development (Godot)
-- 📚 Mengikuti tantangan 100 hari belajar C++
-- 🚀 Suka membangun proyek nyata sebagai cara belajar (learning by doing)
+-  Saat ini belajar Python, Machine Learning, dan pygame
+-  Tertarik juga dengan game development (Godot)
+-  Mengikuti tantangan 100 hari belajar C++
+-  Suka membangun proyek nyata sebagai cara belajar (learning by doing)
 
 ## 🌐 Sosial
 
